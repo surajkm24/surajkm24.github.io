@@ -18,9 +18,14 @@ Open the address Vite prints (usually http://localhost:5173).
 ```bash
 npm run build      # outputs to dist/
 npm run preview    # serve the build locally
-npm run deploy     # build, then publish dist/ to the gh-pages branch
-npm run indexnow   # after deploying: tell Bing and others the site changed
+npm run indexnow   # after a deploy: tell Bing and others the site changed
 ```
+
+Deploys are automatic. Every push to `master` runs `.github/workflows/deploy.yml`, which builds the site and publishes it with GitHub Pages. You can also run it by hand from the repo's Actions tab ("Run workflow").
+
+One-time setup: in the repo go to Settings, then Pages, and set **Source** to **GitHub Actions**. Also turn on **Enforce HTTPS**.
+
+The workflow keeps its build artifact for one day only, so it never builds up storage.
 
 ## Project layout
 
@@ -31,6 +36,7 @@ src/css/            base (tokens, reset), layout, sections, responsive
 src/js/             theme toggle, scroll reveal, card spotlight, nav highlight
 public/             favicons, images, icons.svg, robots.txt, sitemap.xml, llms.txt
 scripts/indexnow.mjs
+.github/workflows/  the Pages deploy workflow
 ```
 
 ## Updating things
