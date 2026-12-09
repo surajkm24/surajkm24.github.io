@@ -1,60 +1,58 @@
 # surajkm24.github.io
 
-Personal portfolio of Suraj Kumar Mishra, live at https://surajkm24.github.io.
+My personal portfolio, live at https://surajkm24.github.io.
 
-Plain HTML, CSS and a little JavaScript, built with [Vite](https://vitejs.dev). There is no UI framework on purpose: the content lives in the HTML, so search engines and AI crawlers can read it directly.
+It's plain HTML, CSS and a bit of JavaScript, bundled with [Vite](https://vitejs.dev). I skipped React on purpose. The content sits right in the HTML, so Google and AI crawlers can read it without running any JavaScript.
 
-## Run it
+## Running it locally
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open the address Vite prints (usually http://localhost:5173).
+Then open the address Vite prints, usually http://localhost:5173.
 
 ## Build and deploy
 
 ```bash
-npm run build      # outputs to dist/
-npm run preview    # serve the build locally
-npm run indexnow   # after a deploy: tell Bing and others the site changed
+npm run build      # builds into dist/
+npm run preview    # serves the build locally
+npm run indexnow   # after a deploy, lets Bing and others know the site changed
 ```
 
-Deploys are automatic. Every push to `master` runs `.github/workflows/deploy.yml`, which builds the site and publishes it with GitHub Pages. You can also run it by hand from the repo's Actions tab ("Run workflow").
+Deploys are automatic. Whenever I push to `master`, the workflow in `.github/workflows/deploy.yml` builds the site and publishes it on GitHub Pages. I can also run it by hand from the Actions tab.
 
-One-time setup: in the repo go to Settings, then Pages, and set **Source** to **GitHub Actions**. Also turn on **Enforce HTTPS**.
+Setup (once): Settings > Pages > Source should be **GitHub Actions**, and **Enforce HTTPS** should be on. The `github-pages` environment also has to allow deploys from `master`.
 
-The workflow keeps its build artifact for one day only, so it never builds up storage.
-
-## Project layout
+## How it's organised
 
 ```
-index.html          all page content, meta tags and structured data
-src/main.js         entry point
-src/css/            base (tokens, reset), layout, sections, responsive
-src/js/             theme toggle, scroll reveal, card spotlight, nav highlight
-public/             favicons, images, icons.svg, robots.txt, sitemap.xml, llms.txt
-scripts/indexnow.mjs
-.github/workflows/  the Pages deploy workflow
+index.html            all the content, meta tags and structured data
+src/main.js           entry point
+src/css/              base (colours, reset), layout, sections, responsive
+src/js/               theme toggle, scroll reveal, card glow, nav highlight
+public/               images, icons.svg, favicons, robots.txt, sitemap.xml, llms.txt
+scripts/indexnow.mjs  the IndexNow ping
+.github/workflows/    the Pages deploy
 ```
 
-## Updating things
+## Changing things
 
-- **Text and links:** edit `index.html`.
-- **Colors:** the variables at the top of `src/css/base.css`. The light theme overrides them under `[data-theme="light"]`.
-- **Icons:** `public/icons.svg`, used as `<use href="/icons.svg#i-react">`.
-- **Resume:** it is a Google Drive link in `index.html`. Replace the file in Drive with "Manage versions" so the link stays the same.
-- **Project screenshots:** `public/images/`, around 1600px wide.
+- **Text and links:** `index.html`
+- **Colours:** the variables at the top of `src/css/base.css` (the light theme overrides them)
+- **Icons:** `public/icons.svg`, used like `<use href="/icons.svg#i-react">`
+- **Project screenshots:** `public/images/`, about 1600px wide
+- **Resume:** it's a Google Drive link in `index.html`. I replace the file in Drive with "Manage versions" so the link doesn't change.
 
 ## Security
 
-GitHub Pages can't send security headers, so `vite.config.js` adds a Content Security Policy `<meta>` tag at build time. It only allows scripts, styles and images from the site itself, plus one hashed inline script for the theme. If you add an external script, font or embed, add its origin to the policy there or the browser will block it.
+GitHub Pages can't send security headers, so `vite.config.js` adds a Content Security Policy `<meta>` tag when I build. It only lets the page load scripts, styles and images from the site itself, plus one hashed inline script for the theme. If I ever add an external script, font or embed, I need to add its origin to that policy or the browser will block it.
 
-Also: keep two-factor authentication on the GitHub account and "Enforce HTTPS" on in the repo's Pages settings. Run `npm audit` now and then.
+I keep two-factor authentication on my GitHub account and run `npm audit` now and then.
 
-## SEO files
+## SEO
 
-- `sitemap.xml` and `robots.txt` are in `public/`. Bump `lastmod` in the sitemap when the page changes.
+- `sitemap.xml` and `robots.txt` live in `public/`. I bump `lastmod` in the sitemap when the page changes.
 - `llms.txt` and `llms-full.txt` are plain-text versions of the site for AI tools.
-- The IndexNow key file is the long hex `.txt` in `public/`.
+- The long hex `.txt` file in `public/` is the IndexNow key.
