@@ -1,37 +1,325 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
-  <link type='file/pdf' href='/assets/Suraj_Kumar_Mishra.pdf' />
-  <link rel="manifest" href="/assets/site.webmanifest">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Suraj | Portfolio</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-  <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Poppins&display=swap"
-    rel="stylesheet">
-  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
-  <script type="text/javascript">
+  <title>Suraj Kumar Mishra | Software Developer (React, Next.js) in Thane, India</title>
+  <meta name="description" content="Suraj Kumar Mishra is a Software Developer in Thane, India, building fast, data-heavy web products with React and Next.js. Experience at Sharpely, projects, skills and contact." />
+  <meta name="author" content="Suraj Kumar Mishra" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://surajkm24.github.io/" />
+  <meta name="theme-color" content="#07080c" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Suraj Kumar Mishra" />
+  <meta property="og:title" content="Suraj Kumar Mishra | Software Developer" />
+  <meta property="og:description" content="Software Developer building fast, data-heavy web products with React and Next.js. Based in Thane, India." />
+  <meta property="og:url" content="https://surajkm24.github.io/" />
+  <meta property="og:image" content="https://surajkm24.github.io/images/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Suraj Kumar Mishra, Software Developer" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Suraj Kumar Mishra | Software Developer" />
+  <meta name="twitter:description" content="Software Developer building fast, data-heavy web products with React and Next.js. Based in Thane, India." />
+  <meta name="twitter:image" content="https://surajkm24.github.io/images/og.jpg" />
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-readable summary" />
+
+  <script>
     (function () {
-      // https://dashboard.emailjs.com/admin/account
-      emailjs.init('YOUR_PUBLIC_KEY');
+      try {
+        var t = localStorage.getItem('theme');
+        if (!t) t = 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
     })();
   </script>
-  <script src="https://unpkg.com/github-calendar@latest/dist/github-calendar.min.js">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://surajkm24.github.io/#website",
+        "url": "https://surajkm24.github.io/",
+        "name": "Suraj Kumar Mishra",
+        "description": "Portfolio of Suraj Kumar Mishra, Software Developer",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://surajkm24.github.io/#person" }
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://surajkm24.github.io/#profilepage",
+        "url": "https://surajkm24.github.io/",
+        "name": "Suraj Kumar Mishra | Software Developer",
+        "isPartOf": { "@id": "https://surajkm24.github.io/#website" },
+        "mainEntity": { "@id": "https://surajkm24.github.io/#person" },
+        "dateModified": "2026-12-09"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://surajkm24.github.io/#person",
+        "name": "Suraj Kumar Mishra",
+        "givenName": "Suraj",
+        "familyName": "Mishra",
+        "url": "https://surajkm24.github.io/",
+        "image": "https://surajkm24.github.io/images/profile.jpg",
+        "email": "mailto:surajkmishra2407@gmail.com",
+        "jobTitle": "Software Developer",
+        "description": "Software Developer building web and mobile products with React, Next.js and React Native, including interfaces, API integrations, payments and access control.",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Mintbox Solutions Pvt. Ltd."
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Thane",
+          "addressRegion": "Maharashtra",
+          "addressCountry": "IN"
+        },
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "Manipal University Jaipur" },
+          { "@type": "EducationalOrganization", "name": "Masai School" }
+        ],
+        "knowsAbout": [
+          "Software Development", "Web Development", "Mobile App Development", "API Integration", "React", "Next.js", "JavaScript", "TypeScript", "Redux Toolkit",
+          "Ant Design", "Chakra UI", "React Native", "Node.js", "Payment gateway integration", "Web development"
+        ],
+        "sameAs": [
+          "https://github.com/surajkm24",
+          "https://www.linkedin.com/in/surajkm24/"
+        ]
+      }
+    ]
+  }
   </script>
-  <!-- <script src="https://cdn.jsdelivr.net/npm/TagCloud@2.2.0/dist/TagCloud.min.js"></script> -->
-  <link rel="stylesheet" href="https://unpkg.com/github-calendar@latest/dist/github-calendar-responsive.css" />
+
+  <script type="module" src="/src/main.js"></script>
 </head>
 
 <body>
-  <div id="root"></div>
-  <script type="module" src="/src/main.jsx"></script>
-</body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="bg" aria-hidden="true"><span class="blob blob--a"></span><span class="blob blob--b"></span><span class="grid"></span></div>
 
+  <header class="nav" id="top">
+    <a class="nav__brand" href="#top" aria-label="Suraj Kumar Mishra, home">
+      <img src="/favicon.svg" width="28" height="28" alt="" />
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme" id="theme-toggle" type="button" aria-label="Switch color theme">
+      <svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="icon icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <p class="pill"><span class="pill__dot" aria-hidden="true"></span>Software Developer at Sharpely</p>
+        <h1 id="hero-title">Suraj <br /><span class="grad">Kumar Mishra</span></h1>
+        <p class="hero__lead">
+          I build fast, data-heavy web and mobile products, from interfaces and API integrations to payments and access control, with React and Next.js. Based in Thane, Maharashtra, India.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#contact">Get in touch</a>
+          <a class="btn" href="https://drive.google.com/file/d/1qTbyd08R5N9KsVmU7zu0b0qOhyEXdRYq/view?usp=sharing" target="_blank" rel="noopener">
+            Resume
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+          <ul class="social" aria-label="Social links">
+            <li><a href="https://github.com/surajkm24" target="_blank" rel="me noopener" aria-label="GitHub">
+              <svg class="icon icon--fill" viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .4.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg></a></li>
+            <li><a href="https://www.linkedin.com/in/surajkm24/" target="_blank" rel="me noopener" aria-label="LinkedIn">
+              <svg class="icon icon--fill" viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-1.9 3.7-1.9 4 0 4.8 2.6 4.8 6V21h-4v-5c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg></a></li>
+            <li><a href="mailto:surajkmishra2407@gmail.com" aria-label="Email">
+              <svg class="icon" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+      <figure class="hero__photo">
+        <div class="ring"><img src="/images/profile.jpg" width="900" height="900" alt="Portrait of Suraj Kumar Mishra, Software Developer" fetchpriority="high" /></div>
+        <figcaption class="chip-float chip-float--a">Next.js &middot; React</figcaption>
+        <figcaption class="chip-float chip-float--b">Web + React Native</figcaption>
+      </figure>
+    </section>
+
+    <!-- Tech marquee -->
+    <div class="marquee" aria-label="Technologies I work with">
+      <ul class="marquee__track">
+        <li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-react"/></svg>React.js</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-nextjs"/></svg>Next.js</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-javascript"/></svg>JavaScript</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-typescript"/></svg>TypeScript</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-redux"/></svg>Redux Toolkit</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-antdesign"/></svg>Ant Design</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-react"/></svg>React Native</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-nodejs"/></svg>Node.js</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-mongodb"/></svg>MongoDB</li><li><svg class="ui" aria-hidden="true"><use href="/icons.svg#u-chart"/></svg>Highcharts</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-chakraui"/></svg>Chakra UI</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-vite"/></svg>Vite</li>
+        <li aria-hidden="true"><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-react"/></svg>React.js</li><li aria-hidden="true"><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-nextjs"/></svg>Next.js</li><li aria-hidden="true"><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-javascript"/></svg>JavaScript</li><li aria-hidden="true"><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-typescript"/></svg>TypeScript</li><li aria-hidden="true"><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-redux"/></svg>Redux Toolkit</li><li aria-hidden="true"><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-antdesign"/></svg>Ant Design</li><li aria-hidden="true"><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-react"/></svg>React Native</li><li aria-hidden="true"><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-nodejs"/></svg>Node.js</li><li aria-hidden="true"><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-mongodb"/></svg>MongoDB</li><li aria-hidden="true"><svg class="ui" aria-hidden="true"><use href="/icons.svg#u-chart"/></svg>Highcharts</li><li aria-hidden="true"><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-chakraui"/></svg>Chakra UI</li><li aria-hidden="true"><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-vite"/></svg>Vite</li>
+      </ul>
+    </div>
+
+    <!-- About -->
+    <section id="about" class="section wrap" aria-labelledby="about-title">
+      <header class="head"><span class="head__icon"><svg class="ui" aria-hidden="true"><use href="/icons.svg#u-user"/></svg></span><h2 id="about-title">About</h2></header>
+      <div class="about">
+        <div class="about__text">
+          <p>I'm a Software Developer based in Thane, Maharashtra, building web and mobile products. Since February 2023 I've been at Mintbox Solutions, working on Sharpely, an investment research platform for stocks, mutual funds and ETFs.</p>
+          <p>I like products with real workflows in them, like payments, access control and data-heavy screens, and I care about code that stays readable as it grows.</p>
+          <p>I started with a MERN stack bootcamp at Masai School in 2022 and completed a BCA from Manipal University Jaipur in 2026.</p>
+        </div>
+        <ul class="card facts">
+          <li><svg class="ui" aria-hidden="true"><use href="/icons.svg#u-briefcase"/></svg><div><p class="facts__k">Working at</p><p>Mintbox Solutions &middot; Sharpely</p></div></li>
+          <li><svg class="ui" aria-hidden="true"><use href="/icons.svg#u-pin"/></svg><div><p class="facts__k">Based in</p><p>Thane, Maharashtra, India</p></div></li>
+          <li><svg class="ui" aria-hidden="true"><use href="/icons.svg#u-code"/></svg><div><p class="facts__k">Builds</p><p>Web and mobile products</p></div></li>
+          <li><svg class="ui" aria-hidden="true"><use href="/icons.svg#u-cap"/></svg><div><p class="facts__k">Education</p><p>BCA, Manipal University Jaipur</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section wrap" aria-labelledby="experience-title">
+      <header class="head"><span class="head__icon"><svg class="ui" aria-hidden="true"><use href="/icons.svg#u-briefcase"/></svg></span><h2 id="experience-title">Experience</h2></header>
+      <p class="company"><strong>Software Developer</strong>, Mintbox Solutions Pvt. Ltd. <span class="meta">Feb 2023 &ndash; Present &middot; Thane, India</span></p>
+      <div class="timeline">
+        <article class="card role">
+          <div class="role__head">
+            <img class="logo" src="/images/sharpely.png" width="44" height="44" alt="Sharpely logo" loading="lazy" />
+            <div>
+              <h3><a href="https://sharpely.in/" target="_blank" rel="noopener">Sharpely <span aria-hidden="true">↗</span></a></h3>
+              <p class="meta">Feb 2023 &ndash; Present</p>
+            </div>
+          </div>
+          <ul class="bullets">
+            <li>Frontend developer across the Sharpely web product: landing and campaign pages, dashboards, detail pages, tool pages and feature pages.</li>
+            <li>Integrated payments on the frontend with the PhonePe and Razorpay SDKs, loaded by script tag.</li>
+            <li>Built and own feature access control: which plan or user can use which feature, and usage-limit checks.</li>
+            <li>Mobile app (React Native, iOS and Android): built individual screens and fixes, and handled payments and access control.</li>
+          </ul>
+          <ul class="chips"><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-nextjs"/></svg>Next.js</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-react"/></svg>React.js</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-redux"/></svg>Redux Toolkit</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-antdesign"/></svg>Ant Design</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-react"/></svg>React Native</li></ul>
+        </article>
+
+        <article class="card role">
+          <div class="role__head">
+            <img class="logo" src="/images/assetment.png" width="44" height="44" alt="Assetment logo" loading="lazy" />
+            <div>
+              <h3>Assetment</h3>
+              <p class="meta">Feb 2023 &ndash; Jun 2023</p>
+            </div>
+          </div>
+          <ul class="bullets"><li>Built and revamped pages for the admin panel.</li></ul>
+          <ul class="chips"><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-react"/></svg>React.js</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-antdesign"/></svg>Ant Design</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section wrap" aria-labelledby="projects-title">
+      <header class="head"><span class="head__icon"><svg class="ui" aria-hidden="true"><use href="/icons.svg#u-layers"/></svg></span><h2 id="projects-title">Projects</h2></header>
+      <div class="projects">
+        <article class="card project project--stack">
+          <a class="project__img" href="https://github.com/surajkm24/trackingtime.co-clone" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="/images/trackingtime.jpg" width="1600" height="1000" alt="" loading="lazy" />
+          </a>
+          <div class="project__body">
+            <p class="tag"><svg class="ui" aria-hidden="true"><use href="/icons.svg#u-layers"/></svg>Full stack</p>
+            <h3>TrackingTime clone</h3>
+            <p class="project__desc">A full stack clone of a time tracking and project management product, built as a team. I built most of the frontend and the backend. Users can sign up, log in, create projects, add and update tasks, and track time.</p>
+            <ul class="chips"><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-react"/></svg>React</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-redux"/></svg>Redux</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-chakraui"/></svg>Chakra UI</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-nodejs"/></svg>Node.js</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-express"/></svg>Express</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-mongodb"/></svg>MongoDB</li></ul>
+            <div class="links"><a class="btn btn--sm" href="https://github.com/surajkm24/trackingtime.co-clone" target="_blank" rel="noopener"><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-github"/></svg>Code<span class="sr"> for TrackingTime clone on GitHub</span></a></div>
+          </div>
+        </article>
+        <article class="card project project--stack">
+          <a class="project__img" href="https://bluemercury-clone-suraj.netlify.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="/images/bluemercury.jpg" width="1600" height="1000" alt="" loading="lazy" />
+          </a>
+          <div class="project__body">
+            <p class="tag"><svg class="ui" aria-hidden="true"><use href="/icons.svg#u-code"/></svg>Frontend</p>
+            <h3>BlueMercury clone</h3>
+            <p class="project__desc">A frontend clone of an e-commerce site for cosmetics and services. Users can sign up, log in and browse the homepage.</p>
+            <ul class="chips"><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-react"/></svg>React</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-chakraui"/></svg>Chakra UI</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-css"/></svg>CSS</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-reactrouter"/></svg>React Router</li></ul>
+            <div class="links"><a class="btn btn--sm btn--primary" href="https://bluemercury-clone-suraj.netlify.app/" target="_blank" rel="noopener"><svg class="ui" aria-hidden="true"><use href="/icons.svg#u-globe"/></svg>Live site<span class="sr"> for BlueMercury clone</span></a><a class="btn btn--sm" href="https://github.com/surajkm24/bluemercury.com-clone" target="_blank" rel="noopener"><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-github"/></svg>Code<span class="sr"> for BlueMercury clone on GitHub</span></a></div>
+          </div>
+        </article>
+        <article class="card project project--stack">
+          <a class="project__img" href="https://wavora-store.netlify.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="/images/wavora.jpg" width="1600" height="1000" alt="" loading="lazy" />
+          </a>
+          <div class="project__body">
+            <p class="tag"><svg class="ui" aria-hidden="true"><use href="/icons.svg#u-code"/></svg>Frontend</p>
+            <h3>Wavora</h3>
+            <p class="project__desc">An e-commerce storefront for headphones and earbuds, rebuilt in React from an earlier vanilla JavaScript project. It has search with filters, a cart with coupons, checkout, accounts, a wishlist and order history. It is a demo, entirely front end, with no real payments.</p>
+            <ul class="chips"><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-react"/></svg>React</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-vite"/></svg>Vite</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-chakraui"/></svg>Chakra UI</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-reactrouter"/></svg>React Router</li></ul>
+            <div class="links"><a class="btn btn--sm btn--primary" href="https://wavora-store.netlify.app/" target="_blank" rel="noopener"><svg class="ui" aria-hidden="true"><use href="/icons.svg#u-globe"/></svg>Live site<span class="sr"> for Wavora</span></a><a class="btn btn--sm" href="https://github.com/surajkm24/wavora-store" target="_blank" rel="noopener"><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-github"/></svg>Code<span class="sr"> for Wavora on GitHub</span></a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section wrap" aria-labelledby="skills-title">
+      <header class="head"><span class="head__icon"><svg class="ui" aria-hidden="true"><use href="/icons.svg#u-code"/></svg></span><h2 id="skills-title">Skills</h2></header>
+      <div class="skills">
+        <div class="card">
+          <h3><svg class="ui" aria-hidden="true"><use href="/icons.svg#u-sparkle"/></svg>Strong</h3>
+          <ul class="chips chips--lg"><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-react"/></svg>React.js</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-nextjs"/></svg>Next.js (App Router)</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-javascript"/></svg>JavaScript</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-html"/></svg>HTML</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-css"/></svg>CSS</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-antdesign"/></svg>Ant Design</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-redux"/></svg>Redux Toolkit</li></ul>
+        </div>
+        <div class="card">
+          <h3><svg class="ui" aria-hidden="true"><use href="/icons.svg#u-wrench"/></svg>Working knowledge</h3>
+          <ul class="chips chips--lg"><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-typescript"/></svg>TypeScript</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-nodejs"/></svg>Node.js</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-express"/></svg>Express</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-mongodb"/></svg>MongoDB</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-chakraui"/></svg>Chakra UI</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-reactrouter"/></svg>React Router</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-vite"/></svg>Vite</li><li><svg class="ui" aria-hidden="true"><use href="/icons.svg#u-chart"/></svg>Highcharts</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-react"/></svg>React Native</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-git"/></svg>Git</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-netlify"/></svg>Netlify</li><li><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-vercel"/></svg>Vercel</li></ul>
+        </div>
+        <div class="card">
+          <h3><svg class="ui" aria-hidden="true"><use href="/icons.svg#u-book"/></svg>Currently learning</h3>
+          <ul class="chips chips--lg chips--quiet"><li>System design</li><li>SQL and databases</li><li>Cybersecurity</li><li>Cloud and DevOps</li><li>AI/ML fundamentals</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section wrap" aria-labelledby="education-title">
+      <header class="head"><span class="head__icon"><svg class="ui" aria-hidden="true"><use href="/icons.svg#u-cap"/></svg></span><h2 id="education-title">Education</h2></header>
+      <div class="edu">
+        <div class="card">
+          <span class="edu__icon"><svg class="ui" aria-hidden="true"><use href="/icons.svg#u-cap"/></svg></span>
+          <div><p class="meta">2023 &ndash; 2026</p><h3>BCA (Distance)</h3><p>Manipal University Jaipur</p></div>
+        </div>
+        <div class="card">
+          <span class="edu__icon"><svg class="ui" aria-hidden="true"><use href="/icons.svg#u-book"/></svg></span>
+          <div><p class="meta">Feb 2022 &ndash; Dec 2022</p><h3>MERN Stack bootcamp</h3><p>Masai School</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section wrap" aria-labelledby="contact-title">
+      <div class="card cta">
+        <p class="idx">06 &mdash; Contact</p>
+        <h2 id="contact-title">Let's build something <span class="grad">together.</span></h2>
+        <p class="cta__lead">I'm open to conversations about software roles and interesting products. Email is the best way to reach me.</p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="mailto:surajkmishra2407@gmail.com"><svg class="ui" aria-hidden="true"><use href="/icons.svg#u-mail"/></svg>surajkmishra2407@gmail.com</a>
+          <a class="btn" href="https://wa.me/918822076879" target="_blank" rel="noopener"><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-whatsapp"/></svg>WhatsApp</a>
+          <a class="btn" href="https://www.linkedin.com/in/surajkm24/" target="_blank" rel="me noopener"><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-linkedin"/></svg>LinkedIn</a>
+          <a class="btn" href="https://github.com/surajkm24" target="_blank" rel="me noopener"><svg class="bi" aria-hidden="true"><use href="/icons.svg#i-github"/></svg>GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p>&copy; <span id="year">2026</span> Suraj Kumar Mishra &middot; Thane, India</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
 </html>

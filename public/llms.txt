@@ -1,0 +1,22 @@
+# Suraj Kumar Mishra
+
+> Suraj Kumar Mishra is a Software Developer based in Thane, Maharashtra, India. He builds web and mobile products with React, Next.js and React Native, and has worked on the Sharpely investment research platform at Mintbox Solutions Pvt. Ltd. since February 2023.
+
+This is the personal portfolio of Suraj Kumar Mishra. The full text of the site is also available in one file at /llms-full.txt.
+
+## Portfolio
+- [Portfolio home](https://surajkm24.github.io/): About, experience, projects, skills, education and contact in one page
+- [Full text for LLMs](https://surajkm24.github.io/llms-full.txt): Complete plain-text version of the portfolio
+- [Resume](https://drive.google.com/file/d/1qTbyd08R5N9KsVmU7zu0b0qOhyEXdRYq/view?usp=sharing): Latest resume (Google Drive)
+
+## Work
+- [Sharpely](https://sharpely.in/): Investment research platform where Suraj works as a Software Developer
+
+## Projects
+- [Wavora](https://github.com/surajkm24/wavora-store): React and Chakra UI e-commerce storefront demo. Live: https://wavora-store.netlify.app/
+- [BlueMercury clone](https://github.com/surajkm24/bluemercury.com-clone): Frontend e-commerce clone in React. Live: https://bluemercury-clone-suraj.netlify.app/
+- [TrackingTime clone](https://github.com/surajkm24/trackingtime.co-clone): Full stack time tracking clone built as a team project (React, Node.js, Express, MongoDB)
+
+## Profiles
+- [GitHub](https://github.com/surajkm24)
+- [LinkedIn](https://www.linkedin.com/in/surajkm24/)

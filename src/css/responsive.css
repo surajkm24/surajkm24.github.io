@@ -1,0 +1,27 @@
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr; padding-top: 110px; min-height: 0; gap: 44px; }
+  .hero__photo { order: -1; width: 220px; justify-self: start; }
+  .chip-float { display: none; }
+  .about { grid-template-columns: 1fr; gap: 28px; }
+  .projects { grid-template-columns: 1fr; }
+  .skills, .edu { grid-template-columns: 1fr; }
+  .section { padding-top: 76px; }
+}
+@media (max-width: 640px) {
+  .nav__links a { padding: 6px 9px; font-size: 13px; }
+  .nav__links a[href="#about"], .nav__links a[href="#skills"] { display: none; }
+  .head__icon { width: 40px; height: 40px; }
+  .project--stack .project__body { padding: 22px; }
+  .project--stack .project__desc { font-size: 15px; }
+  .project--stack h3 { font-size: 1.45rem; }
+  .edu .card { gap: 14px; }
+  .card { padding: 22px; }
+  .timeline { padding-left: 24px; }
+  .timeline .role::after { left: -23px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .blob, .chip-float, .pill__dot, .marquee__track { animation: none; }
+  * { transition-duration: .01ms !important; }
+}

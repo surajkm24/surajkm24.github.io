@@ -1,0 +1,52 @@
+# Suraj Kumar Mishra - Software Developer
+
+Website: https://surajkm24.github.io/
+GitHub: https://github.com/surajkm24
+LinkedIn: https://www.linkedin.com/in/surajkm24/
+Email: surajkmishra2407@gmail.com
+Location: Thane, Maharashtra, India
+Resume: https://drive.google.com/file/d/1qTbyd08R5N9KsVmU7zu0b0qOhyEXdRYq/view?usp=sharing
+
+## Summary
+Suraj Kumar Mishra is a Software Developer based in Thane, Maharashtra, India. He builds fast, data-heavy web and mobile products with React, Next.js and React Native, from interfaces and API integrations to payments and access control.
+
+## Experience
+### Software Developer, Mintbox Solutions Pvt. Ltd. (Feb 2023 - Present), Thane, Maharashtra, India
+
+Sharpely (Feb 2023 - Present), https://sharpely.in/
+- Frontend developer across the Sharpely web product: landing and campaign pages, dashboards, detail pages, tool pages and feature pages.
+- Integrated payments on the frontend with the PhonePe and Razorpay SDKs, loaded by script tag.
+- Built and owns feature access control: which plan or user can use which feature, and usage-limit checks.
+- Mobile app (React Native, iOS and Android): built individual screens and fixes, and handled payments and access control.
+- Stack: Next.js, React.js, Redux Toolkit, Ant Design, React Native.
+
+Assetment (Feb 2023 - Jun 2023)
+- Built and revamped pages for the admin panel.
+- Stack: React.js, Ant Design.
+
+## Projects (all from Masai School)
+### Wavora (individual)
+E-commerce storefront for headphones and earbuds, rebuilt in React from an earlier vanilla JavaScript bootcamp project. Search with filters, cart with coupons, checkout, accounts, wishlist and order history. A demo, entirely front end, with no real payments.
+Tech: React, Vite, Chakra UI, React Router.
+Live: https://wavora-store.netlify.app/
+Code: https://github.com/surajkm24/wavora-store
+
+### BlueMercury clone (individual)
+Frontend clone of an e-commerce site for cosmetics and services. Users can sign up, log in and browse the homepage.
+Tech: React, Chakra UI, CSS, React Router.
+Live: https://bluemercury-clone-suraj.netlify.app/
+Code: https://github.com/surajkm24/bluemercury.com-clone
+
+### TrackingTime clone (team)
+Full stack clone of a time tracking and project management product, built as a team. Suraj built most of the frontend and the backend. Users can sign up, log in, create projects, add and update tasks, and track time.
+Tech: React, Redux, Chakra UI, Node.js, Express, MongoDB.
+Code: https://github.com/surajkm24/trackingtime.co-clone
+
+## Skills
+- Strong: React.js, Next.js (App Router), JavaScript, HTML, CSS, Ant Design, Redux Toolkit
+- Working knowledge: TypeScript, Node.js, Express, MongoDB, Chakra UI, React Router, Vite, Highcharts, React Native, Git, Netlify, Vercel
+- Currently learning: system design, SQL and databases, cybersecurity, cloud and DevOps, AI/ML fundamentals
+
+## Education
+- BCA (Distance), Manipal University Jaipur, 2023 - 2026
+- MERN Stack bootcamp, Masai School, Feb 2022 - Dec 2022
